@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>现代创意网站 - Laxspace风格</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 鼠标跟随元素 -->
+    <div class="cursor-follower"></div>
+    
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 data-text="LAXSPACE">LAXSPACE</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#works" class="nav-link">作品</a></li>
+                <li><a href="#about" class="nav-link">关于</a></li>
+                <li><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="parallax-bg" data-depth="0.1"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-splitting>创造非凡的数字体验</h1>
+            <p class="hero-subtitle">我们专注于打造令人难忘的互动体验</p>
+            <button class="cta-button magnetic">
+                <span>探索作品</span>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- 作品展示区域 -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title">精选作品</h2>
+            <div class="works-grid">
+                <div class="work-item" data-category="web">
+                    <div class="work-image">
+                        <img src="https://picsum.photos/600/400?random=1" alt="项目1" class="zoom-on-hover">
+                        <div class="work-overlay">
+                            <h3>创意品牌网站</h3>
+                            <p>网页设计 · 开发</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="mobile">
+                    <div class="work-image">
+                        <img src="https://picsum.photos/600/400?random=2" alt="项目2" class="zoom-on-hover">
+                        <div class="work-overlay">
+                            <h3>移动应用设计</h3>
+                            <p>UI/UX · 原型</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="branding">
+                    <div class="work-image">
+                        <img src="https://picsum.photos/600/400?random=3" alt="项目3" class="zoom-on-hover">
+                        <div class="work-overlay">
+                            <h3>品牌识别系统</h3>
+                            <p>品牌设计 · 视觉识别</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">关于我们</h2>
+                    <p class="fade-in-up">我们是一支充满激情的创意团队，致力于通过设计和技术创造卓越的数字体验。</p>
+                    <div class="stats">
+                        <div class="stat-item count-up" data-count="50">
+                            <h3>0+</h3>
+                            <p>完成项目</p>
+                        </div>
+                        <div class="stat-item count-up" data-count="5">
+                            <h3>0+</h3>
+                            <p>行业经验</p>
+                        </div>
+                        <div class="stat-item count-up" data-count="30">
+                            <h3>0+</h3>
+                            <p>满意客户</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="floating-element"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系区域 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">开始你的项目</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="你的姓名" class="form-input">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="你的邮箱" class="form-input">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="项目需求" rows="5" class="form-input"></textarea>
+                </div>
+                <button type="submit" class="submit-button magnetic">
+                    <span>发送消息</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 创意工作室. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/splitting/dist/splitting.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
